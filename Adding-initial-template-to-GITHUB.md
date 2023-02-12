@@ -13,7 +13,7 @@ Step 4:
 Configure your username and password. Because otherwise git commit won't work 
 git config --global user.name "Nivedha"
 
-git config --global user.email "nivenagarajan@gmail.com"
+git config --global user.email "youremail@gmail.com"
 
 Step 6:
 Open a gitbub account and create a repository. Copy the clone URI of this repository/branch you created from that repo.
