@@ -32,4 +32,10 @@ In github we can run the branch as code is autodeployed.
 
 <img width="893" alt="image" src="https://user-images.githubusercontent.com/124903063/218324883-b5c19fdb-6b1e-41f3-a389-64066ce26521.png">
 
+<img width="916" alt="image" src="https://user-images.githubusercontent.com/124903063/218324979-b1aa94ef-a32a-484a-988f-17dc03df37fd.png">
+
+If we click the "View Deployment" in the above it takes us to the deployed page. In our case the URL is as follows:
+
+https://nivedha-lenny.github.io/
+
 
