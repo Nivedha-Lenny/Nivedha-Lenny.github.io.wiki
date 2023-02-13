@@ -10,3 +10,8 @@ Conversion error: Jekyll::Converters::Scss encountered an error while converting
 
 Introducing the Jekyll!!
 
+
+
+Found this in a site:
+This article does not cover deployment of Jekyll through a web server. Nevertheless, that Jekyll is also the engine behind GitHub's "pages" feature is worth mentioning; naming a GitHub project "example.github.io" is enough to have your static site generated and published at http://example.github.io/. In this case, however, you will lose the ability to customize your website with non-standard plugins.
+
