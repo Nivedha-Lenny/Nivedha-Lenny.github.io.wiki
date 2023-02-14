@@ -16,7 +16,7 @@ Found this in a site:
 This article does not cover deployment of Jekyll through a web server. Nevertheless, that Jekyll is also the engine behind GitHub's "pages" feature is worth mentioning; naming a GitHub project "example.github.io" is enough to have your static site generated and published at http://example.github.io/. In this case, however, you will lose the ability to customize your website with non-standard plugins.
 
 
-All the above was a grand waste of time. Deploying an angular application does not require Jekyll. 
+**All the above was a grand waste of time. Deploying an angular application does not require Jekyll.** 
 
 I followed all the steps listed in the below link and except for one error I will detail below that I again analysed to fix, it worked superb
 
